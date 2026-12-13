@@ -1,0 +1,14 @@
+{
+  "name": "ai-lead-automation",
+  "version": "1.0.0",
+  "description": "Independent demo: webhook -> validation -> AI classification & extraction -> SQLite -> CRM sync -> suggested reply -> team notification, with retries and a dead-letter queue.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test --test-concurrency=1",
+    "demo": "node scripts/send-sample-inquiries.js"
+  },
+  "license": "MIT"
+}
